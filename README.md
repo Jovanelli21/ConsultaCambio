@@ -92,4 +92,4 @@ R$ 10,00 equivalem a 1,74 USD
 
 👨‍💻 Autor
 
-Desenvolvido por Jovanelli — GitHub
+Desenvolvido por Jovanelli — https://github.com/Jovanelli21/
